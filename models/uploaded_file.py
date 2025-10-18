@@ -1,4 +1,4 @@
-from app import db
+from .db_extension import db
 
 class UploadedFile(db.Model):
     id = db.Column(db.Integer, primary_key = True)

@@ -2,11 +2,14 @@ import os
 import uuid
 from werkzeug.utils import secure_filename
 from models.uploaded_file import UploadedFile
-from app import db
+from models.db_extension import db
 import logging
+
 ALLOWED_EXTENSIONS = {'png', 'jpg', 'jpeg', 'pdf', 'txt'}
+
 def allowed_file(filename):
     return '.' in filename and filename.rsplit('.', 1)[1].lower() in ALLOWED_EXTENSIONS
+
 def save_file(file, base_folder):
     if not allowed_file(file.filename):
         raise ValueError('File type not allowed')
@@ -16,9 +19,11 @@ def save_file(file, base_folder):
     unique_name = f"{uuid.uuid4().hex}_{filename}"
     save_path = os.path.join(base_folder, unique_name)
     file.save(save_path)
+
     new_file = UploadedFile(filename=unique_name, file_path=save_path)
     db.session.add(new_file)
     db.session.commit()
+    
     logging.info(f"File saved: {save_path}")
     return new_file
 
