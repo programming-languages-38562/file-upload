@@ -1,0 +1,21 @@
+2025-10-18 22:38:56,221 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 22:38:56,222 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 22:38:56,223 [INFO]  * Restarting with stat
+2025-10-18 22:38:56,879 [WARNING]  * Debugger is active!
+2025-10-18 22:38:56,881 [INFO]  * Debugger PIN: 681-091-574
+2025-10-18 22:39:11,250 [INFO] File saved: uploads/b18fc54fb8274d10a6f05da3d689dfbf\ccdf1d981d1a481ebe1e10010c00f68f_va.png
+2025-10-18 22:39:11,255 [INFO] 127.0.0.1 - - [18/Oct/2025 22:39:11] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-18 22:39:17,622 [INFO] 127.0.0.1 - - [18/Oct/2025 22:39:17] "[33mGET /upload/1 HTTP/1.1[0m" 404 -
+2025-10-18 22:39:38,104 [INFO] 127.0.0.1 - - [18/Oct/2025 22:39:38] "GET /file/1 HTTP/1.1" 200 -
+2025-10-18 22:40:31,093 [INFO] File updated: ID=1
+2025-10-18 22:40:31,096 [INFO] 127.0.0.1 - - [18/Oct/2025 22:40:31] "PUT /file/1 HTTP/1.1" 200 -
+2025-10-18 22:40:46,270 [INFO] 127.0.0.1 - - [18/Oct/2025 22:40:46] "GET /file/1 HTTP/1.1" 200 -
+2025-10-18 22:40:52,996 [INFO] 127.0.0.1 - - [18/Oct/2025 22:40:52] "[33mGET /file/2 HTTP/1.1[0m" 404 -
+2025-10-18 22:40:57,066 [ERROR] Update error: File not found
+2025-10-18 22:40:57,067 [INFO] 127.0.0.1 - - [18/Oct/2025 22:40:57] "[31m[1mPUT /file/2 HTTP/1.1[0m" 400 -
+2025-10-18 22:41:00,979 [ERROR] Delete error: File not found
+2025-10-18 22:41:00,980 [INFO] 127.0.0.1 - - [18/Oct/2025 22:41:00] "[31m[1mDELETE /file/2 HTTP/1.1[0m" 400 -
+2025-10-18 22:41:03,949 [INFO] File deleted from storage: uploads/b18fc54fb8274d10a6f05da3d689dfbf\f022d7b6212947b7b05f6c5603bbbcb1_731-7312556_download-png.png
+2025-10-18 22:41:03,953 [INFO] Record deleted: ID=1
+2025-10-18 22:41:03,953 [INFO] 127.0.0.1 - - [18/Oct/2025 22:41:03] "DELETE /file/1 HTTP/1.1" 200 -
