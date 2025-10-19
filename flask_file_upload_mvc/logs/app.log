@@ -1,0 +1,20 @@
+2025-10-19 18:06:07,123 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-19 18:06:07,124 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-19 18:06:07,132 [INFO]  * Restarting with stat
+2025-10-19 18:06:07,639 [WARNING]  * Debugger is active!
+2025-10-19 18:06:07,644 [INFO]  * Debugger PIN: 888-738-973
+2025-10-19 18:07:56,688 [INFO] File saved: uploads/5aa65aafe1e34922ba95fc4deb14a631\ec41709c9895478299d4787de632235c_atsu-ghost-of-yotei-5120x2880-22239.jpg
+2025-10-19 18:07:56,693 [INFO] 127.0.0.1 - - [19/Oct/2025 18:07:56] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 18:08:12,420 [INFO] 127.0.0.1 - - [19/Oct/2025 18:08:12] "GET /file/1 HTTP/1.1" 200 -
+2025-10-19 18:09:09,243 [INFO] 127.0.0.1 - - [19/Oct/2025 18:09:09] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-19 18:10:10,627 [INFO] File saved: uploads/9eed0c129d094b9aa4d9692bc52b4e0e\e8bf7256c3a24b5f93677e6a220ee138_nternet-meme-Hitler-vs-Stalin.png
+2025-10-19 18:10:10,629 [INFO] 127.0.0.1 - - [19/Oct/2025 18:10:10] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 18:10:29,341 [INFO] 127.0.0.1 - - [19/Oct/2025 18:10:29] "GET /file/2 HTTP/1.1" 200 -
+2025-10-19 18:11:01,754 [INFO] File saved: uploads/724002efaa6d45bba7b09c7d5c3d85df\a35c071a2a8b48a8a7b484f66bb4f471_ao0dY93_460s.jpg
+2025-10-19 18:11:01,756 [INFO] 127.0.0.1 - - [19/Oct/2025 18:11:01] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 18:12:06,299 [INFO] File saved: uploads/75243f10e0e4460883a8638bce349982\f7bb11f564fb40c2a9b14005e5f781ae_images.jpg
+2025-10-19 18:12:06,300 [INFO] 127.0.0.1 - - [19/Oct/2025 18:12:06] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 18:12:18,064 [INFO] File saved: uploads/3ab79e69eb944ea9a28938d8e76fa8cb\30c3f0015a8e44928ad16401e5b62ab9_8lm9ekuwf8c71.jpg
+2025-10-19 18:12:18,065 [INFO] 127.0.0.1 - - [19/Oct/2025 18:12:18] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 18:12:23,526 [INFO] 127.0.0.1 - - [19/Oct/2025 18:12:23] "GET /file/4 HTTP/1.1" 200 -
