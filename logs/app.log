@@ -1,0 +1,449 @@
+2025-10-18 16:49:02,250 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 16:49:02,250 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 16:49:02,253 [INFO]  * Restarting with stat
+2025-10-18 16:49:03,321 [WARNING]  * Debugger is active!
+2025-10-18 16:49:03,327 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 17:11:27,832 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 17:11:27,833 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 17:11:27,836 [INFO]  * Restarting with stat
+2025-10-18 17:11:29,034 [WARNING]  * Debugger is active!
+2025-10-18 17:11:29,042 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 18:06:30,142 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 18:06:30,143 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 18:06:30,147 [INFO]  * Restarting with stat
+2025-10-18 18:06:31,194 [WARNING]  * Debugger is active!
+2025-10-18 18:06:31,211 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 18:12:08,116 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 18:12:08,116 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 18:12:08,120 [INFO]  * Restarting with stat
+2025-10-18 18:12:09,523 [WARNING]  * Debugger is active!
+2025-10-18 18:12:09,529 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 18:21:32,566 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 18:21:32,567 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 18:21:32,569 [INFO]  * Restarting with stat
+2025-10-18 18:21:33,721 [WARNING]  * Debugger is active!
+2025-10-18 18:21:33,727 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 18:22:09,511 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 18:22:09,511 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 18:22:09,516 [INFO]  * Restarting with stat
+2025-10-18 18:22:10,722 [WARNING]  * Debugger is active!
+2025-10-18 18:22:10,728 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 18:52:24,971 [INFO] 127.0.0.1 - - [18/Oct/2025 18:52:24] "[33mGET /file/1 HTTP/1.1[0m" 404 -
+2025-10-18 18:52:59,735 [INFO] 127.0.0.1 - - [18/Oct/2025 18:52:59] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 18:53:55,309 [INFO] 127.0.0.1 - - [18/Oct/2025 18:53:55] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 19:00:10,898 [INFO] 127.0.0.1 - - [18/Oct/2025 19:00:10] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 19:01:26,641 [INFO] 127.0.0.1 - - [18/Oct/2025 19:01:26] "[33mGET /file HTTP/1.1[0m" 404 -
+2025-10-18 19:01:32,393 [INFO] 127.0.0.1 - - [18/Oct/2025 19:01:32] "[33mGET /file/1 HTTP/1.1[0m" 404 -
+2025-10-18 19:28:49,721 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 19:28:49,729 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 19:28:49,985 [INFO]  * Restarting with stat
+2025-10-18 19:28:50,017 [INFO]  * Restarting with stat
+2025-10-18 19:28:51,764 [WARNING]  * Debugger is active!
+2025-10-18 19:28:51,764 [WARNING]  * Debugger is active!
+2025-10-18 19:28:51,771 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 19:28:51,772 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 19:29:01,954 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 19:29:01,955 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 19:37:17,680 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 19:37:17,680 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 19:44:58,513 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 19:44:58,513 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 19:44:58,517 [INFO]  * Restarting with stat
+2025-10-18 19:44:59,704 [WARNING]  * Debugger is active!
+2025-10-18 19:44:59,709 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 19:49:44,238 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 19:49:44,238 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 19:49:44,241 [INFO]  * Restarting with stat
+2025-10-18 19:49:45,454 [WARNING]  * Debugger is active!
+2025-10-18 19:49:45,463 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 19:58:36,666 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 19:58:36,666 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 19:58:36,668 [INFO]  * Restarting with stat
+2025-10-18 19:58:37,856 [WARNING]  * Debugger is active!
+2025-10-18 19:58:37,862 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:13,253 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 20:00:13,271 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 20:00:13,284 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 20:00:13,526 [INFO]  * Restarting with stat
+2025-10-18 20:00:13,539 [INFO]  * Restarting with stat
+2025-10-18 20:00:13,542 [INFO]  * Restarting with stat
+2025-10-18 20:00:15,609 [WARNING]  * Debugger is active!
+2025-10-18 20:00:15,609 [WARNING]  * Debugger is active!
+2025-10-18 20:00:15,617 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:15,619 [WARNING]  * Debugger is active!
+2025-10-18 20:00:15,619 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:15,628 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:16,805 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-18 20:00:17,020 [INFO]  * Restarting with stat
+2025-10-18 20:00:17,029 [INFO]  * Restarting with stat
+2025-10-18 20:00:17,832 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-18 20:00:18,009 [INFO]  * Restarting with stat
+2025-10-18 20:00:18,491 [WARNING]  * Debugger is active!
+2025-10-18 20:00:18,502 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:18,521 [WARNING]  * Debugger is active!
+2025-10-18 20:00:18,533 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:19,332 [WARNING]  * Debugger is active!
+2025-10-18 20:00:19,340 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:32,504 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-10-18 20:00:32,673 [INFO]  * Restarting with stat
+2025-10-18 20:00:32,812 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-10-18 20:00:32,818 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-10-18 20:00:33,006 [INFO]  * Restarting with stat
+2025-10-18 20:00:33,019 [INFO]  * Restarting with stat
+2025-10-18 20:00:34,162 [WARNING]  * Debugger is active!
+2025-10-18 20:00:34,170 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:34,348 [WARNING]  * Debugger is active!
+2025-10-18 20:00:34,354 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:34,397 [WARNING]  * Debugger is active!
+2025-10-18 20:00:34,405 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:40,807 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\models\\uploaded_file.py', reloading
+2025-10-18 20:00:40,814 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\models\\uploaded_file.py', reloading
+2025-10-18 20:00:40,844 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\models\\uploaded_file.py', reloading
+2025-10-18 20:00:41,035 [INFO]  * Restarting with stat
+2025-10-18 20:00:41,037 [INFO]  * Restarting with stat
+2025-10-18 20:00:41,086 [INFO]  * Restarting with stat
+2025-10-18 20:00:42,431 [WARNING]  * Debugger is active!
+2025-10-18 20:00:42,441 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:42,443 [WARNING]  * Debugger is active!
+2025-10-18 20:00:42,451 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:42,460 [WARNING]  * Debugger is active!
+2025-10-18 20:00:42,471 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:48,032 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\services\\file_service.py', reloading
+2025-10-18 20:00:48,041 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\services\\file_service.py', reloading
+2025-10-18 20:00:48,056 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\services\\file_service.py', reloading
+2025-10-18 20:00:48,303 [INFO]  * Restarting with stat
+2025-10-18 20:00:48,320 [INFO]  * Restarting with stat
+2025-10-18 20:00:48,346 [INFO]  * Restarting with stat
+2025-10-18 20:00:49,794 [WARNING]  * Debugger is active!
+2025-10-18 20:00:49,798 [WARNING]  * Debugger is active!
+2025-10-18 20:00:49,800 [WARNING]  * Debugger is active!
+2025-10-18 20:00:49,803 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:49,808 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:00:49,810 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:08,578 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 20:03:08,584 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 20:03:08,598 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-10-18 20:03:08,851 [INFO]  * Restarting with stat
+2025-10-18 20:03:08,868 [INFO]  * Restarting with stat
+2025-10-18 20:03:08,874 [INFO]  * Restarting with stat
+2025-10-18 20:03:10,789 [WARNING]  * Debugger is active!
+2025-10-18 20:03:10,797 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:10,807 [WARNING]  * Debugger is active!
+2025-10-18 20:03:10,816 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:10,825 [WARNING]  * Debugger is active!
+2025-10-18 20:03:10,834 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:11,923 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-18 20:03:11,952 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-18 20:03:11,957 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-18 20:03:12,283 [INFO]  * Restarting with stat
+2025-10-18 20:03:12,295 [INFO]  * Restarting with stat
+2025-10-18 20:03:12,310 [INFO]  * Restarting with stat
+2025-10-18 20:03:14,055 [WARNING]  * Debugger is active!
+2025-10-18 20:03:14,060 [WARNING]  * Debugger is active!
+2025-10-18 20:03:14,065 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:14,069 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:14,070 [WARNING]  * Debugger is active!
+2025-10-18 20:03:14,078 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:16,239 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-10-18 20:03:16,249 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-10-18 20:03:16,254 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-10-18 20:03:16,514 [INFO]  * Restarting with stat
+2025-10-18 20:03:16,516 [INFO]  * Restarting with stat
+2025-10-18 20:03:16,525 [INFO]  * Restarting with stat
+2025-10-18 20:03:18,317 [WARNING]  * Debugger is active!
+2025-10-18 20:03:18,326 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:18,339 [WARNING]  * Debugger is active!
+2025-10-18 20:03:18,348 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:18,372 [WARNING]  * Debugger is active!
+2025-10-18 20:03:18,381 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:18,488 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\models\\uploaded_file.py', reloading
+2025-10-18 20:03:18,670 [INFO]  * Restarting with stat
+2025-10-18 20:03:19,445 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\models\\uploaded_file.py', reloading
+2025-10-18 20:03:19,599 [INFO]  * Restarting with stat
+2025-10-18 20:03:19,641 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\models\\uploaded_file.py', reloading
+2025-10-18 20:03:19,949 [INFO]  * Restarting with stat
+2025-10-18 20:03:20,299 [WARNING]  * Debugger is active!
+2025-10-18 20:03:20,315 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:21,259 [WARNING]  * Debugger is active!
+2025-10-18 20:03:21,268 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:21,359 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\services\\file_service.py', reloading
+2025-10-18 20:03:21,400 [WARNING]  * Debugger is active!
+2025-10-18 20:03:21,407 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:21,456 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\services\\file_service.py', reloading
+2025-10-18 20:03:21,560 [INFO]  * Restarting with stat
+2025-10-18 20:03:21,687 [INFO]  * Restarting with stat
+2025-10-18 20:03:22,521 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\services\\file_service.py', reloading
+2025-10-18 20:03:22,699 [INFO]  * Restarting with stat
+2025-10-18 20:03:23,343 [WARNING]  * Debugger is active!
+2025-10-18 20:03:23,352 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:23,366 [WARNING]  * Debugger is active!
+2025-10-18 20:03:23,376 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:24,230 [WARNING]  * Debugger is active!
+2025-10-18 20:03:24,236 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:03:34,906 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 20:03:34,907 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 20:03:34,909 [INFO]  * Restarting with stat
+2025-10-18 20:03:36,164 [WARNING]  * Debugger is active!
+2025-10-18 20:03:36,169 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:14:19,923 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 20:14:19,923 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 20:14:19,926 [INFO]  * Restarting with stat
+2025-10-18 20:14:21,070 [WARNING]  * Debugger is active!
+2025-10-18 20:14:21,088 [INFO]  * Debugger PIN: 361-290-912
+2025-10-18 20:29:20,425 [INFO] 127.0.0.1 - - [18/Oct/2025 20:29:20] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-18 20:29:49,045 [INFO] 127.0.0.1 - - [18/Oct/2025 20:29:49] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-18 20:30:28,586 [INFO] 127.0.0.1 - - [18/Oct/2025 20:30:28] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-18 20:30:32,227 [INFO] 127.0.0.1 - - [18/Oct/2025 20:30:32] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-18 20:31:06,601 [INFO] 127.0.0.1 - - [18/Oct/2025 20:31:06] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-18 20:31:08,705 [INFO] 127.0.0.1 - - [18/Oct/2025 20:31:08] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-18 20:31:43,276 [INFO] 127.0.0.1 - - [18/Oct/2025 20:31:43] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-18 20:31:58,975 [INFO] 127.0.0.1 - - [18/Oct/2025 20:31:58] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 20:32:06,561 [INFO] 127.0.0.1 - - [18/Oct/2025 20:32:06] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 20:32:30,884 [INFO] 127.0.0.1 - - [18/Oct/2025 20:32:30] "[33mGET /file/1 HTTP/1.1[0m" 404 -
+2025-10-18 20:34:35,823 [INFO] 127.0.0.1 - - [18/Oct/2025 20:34:35] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 20:38:18,671 [ERROR] Upload error: File type not allowed
+2025-10-18 20:38:18,672 [INFO] 127.0.0.1 - - [18/Oct/2025 20:38:18] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 20:39:54,924 [INFO] File saved: uploads/bbc10cb3d8124e21930a71ca22359f18\1f32cee475044ed68a599875a95aa34c_invoker_1.jpg
+2025-10-18 20:39:54,931 [INFO] 127.0.0.1 - - [18/Oct/2025 20:39:54] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-18 20:39:57,804 [INFO] File saved: uploads/47d4179635a54e15bcf19ff37660e1fa\0b119aff9e3d496bbb07abe22e9fbb50_invoker_1.jpg
+2025-10-18 20:39:57,808 [INFO] 127.0.0.1 - - [18/Oct/2025 20:39:57] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-18 20:41:02,184 [INFO] File saved: uploads/e011651621ea4d2d8d9ca2e7b2708703\f51e2da5d48e4b659c9628865c590af7_invoker_1.jpg
+2025-10-18 20:41:02,187 [INFO] 127.0.0.1 - - [18/Oct/2025 20:41:02] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-18 20:42:06,960 [INFO] 127.0.0.1 - - [18/Oct/2025 20:42:06] "GET /file/1 HTTP/1.1" 200 -
+2025-10-18 20:42:17,982 [INFO] 127.0.0.1 - - [18/Oct/2025 20:42:17] "GET /file/2 HTTP/1.1" 200 -
+2025-10-18 20:42:49,431 [INFO] 127.0.0.1 - - [18/Oct/2025 20:42:49] "GET /file/3 HTTP/1.1" 200 -
+2025-10-18 20:43:04,225 [INFO] 127.0.0.1 - - [18/Oct/2025 20:43:04] "GET /file/3 HTTP/1.1" 200 -
+2025-10-18 20:43:14,633 [INFO] 127.0.0.1 - - [18/Oct/2025 20:43:14] "[33mGET /file/4 HTTP/1.1[0m" 404 -
+2025-10-18 20:51:00,127 [INFO] File saved: uploads\f5ff40448a954a1c87c3cc4ac027807d_panda.jpg
+2025-10-18 20:51:00,142 [INFO] File updated: ID=3
+2025-10-18 20:51:00,144 [INFO] 127.0.0.1 - - [18/Oct/2025 20:51:00] "PUT /file/3 HTTP/1.1" 200 -
+2025-10-18 20:51:30,975 [INFO] 127.0.0.1 - - [18/Oct/2025 20:51:30] "GET /file/3 HTTP/1.1" 200 -
+2025-10-18 20:52:05,857 [INFO] File deleted from storage: uploads/47d4179635a54e15bcf19ff37660e1fa\0b119aff9e3d496bbb07abe22e9fbb50_invoker_1.jpg
+2025-10-18 20:52:05,877 [INFO] Record deleted: ID=2
+2025-10-18 20:52:05,878 [INFO] 127.0.0.1 - - [18/Oct/2025 20:52:05] "DELETE /file/2 HTTP/1.1" 200 -
+2025-10-18 20:52:10,908 [INFO] 127.0.0.1 - - [18/Oct/2025 20:52:10] "[33mGET /file/2 HTTP/1.1[0m" 404 -
+2025-10-18 20:52:14,851 [INFO] 127.0.0.1 - - [18/Oct/2025 20:52:14] "[33mGET /file/2 HTTP/1.1[0m" 404 -
+2025-10-18 20:52:21,754 [INFO] 127.0.0.1 - - [18/Oct/2025 20:52:21] "[33mGET /file/2 HTTP/1.1[0m" 404 -
+2025-10-18 20:52:30,937 [INFO] 127.0.0.1 - - [18/Oct/2025 20:52:30] "[33mGET /file/2 HTTP/1.1[0m" 404 -
+2025-10-18 20:52:36,056 [INFO] 127.0.0.1 - - [18/Oct/2025 20:52:36] "GET /file/1 HTTP/1.1" 200 -
+2025-10-18 20:52:41,091 [INFO] 127.0.0.1 - - [18/Oct/2025 20:52:41] "GET /file/3 HTTP/1.1" 200 -
+2025-10-28 12:38:14,439 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-28 12:38:14,439 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-28 12:38:14,442 [INFO]  * Restarting with stat
+2025-10-28 12:38:15,980 [WARNING]  * Debugger is active!
+2025-10-28 12:38:15,989 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 14:15:23,249 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-06 14:15:23,250 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-06 14:15:23,254 [INFO]  * Restarting with stat
+2025-11-06 14:15:25,030 [WARNING]  * Debugger is active!
+2025-11-06 14:15:25,045 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 14:15:44,968 [INFO] 127.0.0.1 - - [06/Nov/2025 14:15:44] "GET /file/3 HTTP/1.1" 200 -
+2025-11-06 14:16:23,701 [INFO] File deleted from storage: uploads\f5ff40448a954a1c87c3cc4ac027807d_panda.jpg
+2025-11-06 14:16:23,735 [INFO] Record deleted: ID=3
+2025-11-06 14:16:23,738 [INFO] 127.0.0.1 - - [06/Nov/2025 14:16:23] "DELETE /file/3 HTTP/1.1" 200 -
+2025-11-06 14:16:32,008 [INFO] 127.0.0.1 - - [06/Nov/2025 14:16:32] "[33mGET /file/3 HTTP/1.1[0m" 404 -
+2025-11-06 14:16:48,556 [INFO] 127.0.0.1 - - [06/Nov/2025 14:16:48] "GET /file/1 HTTP/1.1" 200 -
+2025-11-06 14:20:29,858 [INFO] File saved: uploads\4597ea6071654854801cfd5d8c504fa1_pennywise.jpg
+2025-11-06 14:20:29,878 [INFO] File updated: ID=1
+2025-11-06 14:20:29,880 [INFO] 127.0.0.1 - - [06/Nov/2025 14:20:29] "PUT /file/1 HTTP/1.1" 200 -
+2025-11-06 14:20:37,033 [INFO] 127.0.0.1 - - [06/Nov/2025 14:20:37] "GET /file/1 HTTP/1.1" 200 -
+2025-11-06 14:21:23,954 [INFO] 127.0.0.1 - - [06/Nov/2025 14:21:23] "[33mPOST /file HTTP/1.1[0m" 404 -
+2025-11-06 14:21:56,455 [INFO] File saved: uploads/0e73827f62b64ffda056012450a4560f\ec6199cfb6ff4ad7bce1344922a00da1_invoker_1.jpg
+2025-11-06 14:21:56,458 [INFO] 127.0.0.1 - - [06/Nov/2025 14:21:56] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:22:19,375 [INFO] File saved: uploads/197b4640230e4be08a0c544732dc3ca6\39a0c526fde64ddbbb19628fda4a3f49_invoker.jpg
+2025-11-06 14:22:19,377 [INFO] 127.0.0.1 - - [06/Nov/2025 14:22:19] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:22:41,391 [INFO] File saved: uploads/03eb3c6337d94f69876dad6d948a2e2a\6e1872778f5542e89057631f90be6b7b_invoker.jpg
+2025-11-06 14:22:41,397 [INFO] 127.0.0.1 - - [06/Nov/2025 14:22:41] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:23:04,485 [INFO] File saved: uploads/7cf5b5f7fddd4ba3b082dbb01ce42de4\a17037938fc64077b79013e909c2ef52_panda.jpg
+2025-11-06 14:23:04,487 [INFO] 127.0.0.1 - - [06/Nov/2025 14:23:04] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:23:17,677 [INFO] 127.0.0.1 - - [06/Nov/2025 14:23:17] "[33mPOST /uploads HTTP/1.1[0m" 404 -
+2025-11-06 14:23:56,996 [INFO] File saved: uploads/b273d7c30bac40bc9f1c0e85c567b609\297e878600944b9793dc6d55b2cb986b_panda.jpg
+2025-11-06 14:23:57,001 [INFO] 127.0.0.1 - - [06/Nov/2025 14:23:57] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:24:38,167 [INFO] File saved: uploads/d93a1feb2a6b475b9f1eee59890210ac\2f055048a546498a8b158a8d3d42798d_invoker.jpg
+2025-11-06 14:24:38,169 [INFO] 127.0.0.1 - - [06/Nov/2025 14:24:38] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:26:38,330 [INFO] File saved: uploads/f4888b04f81f45ff8960dbbb6b9a5df4\64d2c722871d4ef4b112c02ed4370184_invoker.jpg
+2025-11-06 14:26:38,333 [INFO] 127.0.0.1 - - [06/Nov/2025 14:26:38] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:26:53,982 [INFO] File saved: uploads/cb6db697972e4131b0543cb920c34b7f\d9c8e42ca1c54620903817026269b437_invoker.jpg
+2025-11-06 14:26:53,984 [INFO] 127.0.0.1 - - [06/Nov/2025 14:26:53] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:31:29,411 [INFO] 127.0.0.1 - - [06/Nov/2025 14:31:29] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-11-06 14:31:45,602 [INFO] File saved: uploads/6e3eeb22b2ce42ccade934d90ec077fa\f006a6fb23c3472b8057d452b64126aa_panda.jpg
+2025-11-06 14:31:45,604 [INFO] 127.0.0.1 - - [06/Nov/2025 14:31:45] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 14:32:05,062 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:05] "[33mGET /upload/1 HTTP/1.1[0m" 404 -
+2025-11-06 14:32:11,619 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:11] "GET /file/1 HTTP/1.1" 200 -
+2025-11-06 14:32:16,800 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:16] "[33mGET /file/2 HTTP/1.1[0m" 404 -
+2025-11-06 14:32:21,070 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:21] "[33mGET /file/3 HTTP/1.1[0m" 404 -
+2025-11-06 14:32:24,899 [ERROR] Get error: [WinError 2] The system cannot find the file specified: 'C:\\Users\\John\\file-upload\\uploads\\f5ff40448a954a1c87c3cc4ac027807d_panda.jpg'
+2025-11-06 14:32:24,900 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:24] "[31m[1mGET /file/4 HTTP/1.1[0m" 400 -
+2025-11-06 14:32:33,706 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:33] "GET /file/5 HTTP/1.1" 200 -
+2025-11-06 14:32:39,571 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:39] "GET /file/6 HTTP/1.1" 200 -
+2025-11-06 14:32:43,642 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:43] "GET /file/7 HTTP/1.1" 200 -
+2025-11-06 14:32:48,351 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:48] "GET /file/8 HTTP/1.1" 200 -
+2025-11-06 14:32:53,935 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:53] "GET /file/9 HTTP/1.1" 200 -
+2025-11-06 14:32:58,650 [INFO] 127.0.0.1 - - [06/Nov/2025 14:32:58] "GET /file/10 HTTP/1.1" 200 -
+2025-11-06 14:33:02,556 [INFO] 127.0.0.1 - - [06/Nov/2025 14:33:02] "GET /file/11 HTTP/1.1" 200 -
+2025-11-06 14:33:06,406 [INFO] 127.0.0.1 - - [06/Nov/2025 14:33:06] "GET /file/12 HTTP/1.1" 200 -
+2025-11-06 14:33:09,760 [INFO] 127.0.0.1 - - [06/Nov/2025 14:33:09] "GET /file/13 HTTP/1.1" 200 -
+2025-11-06 14:59:25,965 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-06 14:59:25,965 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-06 14:59:25,968 [INFO]  * Restarting with stat
+2025-11-06 14:59:27,079 [WARNING]  * Debugger is active!
+2025-11-06 14:59:27,089 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 15:00:26,055 [INFO] 127.0.0.1 - - [06/Nov/2025 15:00:26] "[33mGET /auth/login HTTP/1.1[0m" 404 -
+2025-11-06 15:00:34,733 [INFO] 127.0.0.1 - - [06/Nov/2025 15:00:34] "[33mGET /auth/login HTTP/1.1[0m" 404 -
+2025-11-06 15:01:02,180 [INFO] 127.0.0.1 - - [06/Nov/2025 15:01:02] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-11-06 15:01:04,110 [INFO] 127.0.0.1 - - [06/Nov/2025 15:01:04] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-11-06 15:01:46,531 [INFO] 127.0.0.1 - - [06/Nov/2025 15:01:46] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-11-06 15:02:28,662 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\config.py', reloading
+2025-11-06 15:02:28,666 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\config.py', reloading
+2025-11-06 15:02:28,827 [INFO]  * Restarting with stat
+2025-11-06 15:02:28,920 [INFO]  * Restarting with stat
+2025-11-06 15:02:30,956 [WARNING]  * Debugger is active!
+2025-11-06 15:02:30,964 [WARNING]  * Debugger is active!
+2025-11-06 15:02:30,971 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 15:02:30,976 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 15:02:32,128 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-11-06 15:02:32,130 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\extensions.py', reloading
+2025-11-06 15:02:32,290 [INFO]  * Restarting with stat
+2025-11-06 15:06:28,008 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-06 15:06:28,009 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-06 15:06:28,011 [INFO]  * Restarting with stat
+2025-11-06 15:06:29,160 [WARNING]  * Debugger is active!
+2025-11-06 15:06:29,170 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 15:08:07,159 [WARNING] Login attempt for user: 'wronguser' - Result: FAILED
+2025-11-06 15:08:07,161 [INFO] 127.0.0.1 - - [06/Nov/2025 15:08:07] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-06 15:08:34,110 [INFO] Login attempt for user: 'testuser' - Result: SUCCESS
+2025-11-06 15:08:34,111 [INFO] 127.0.0.1 - - [06/Nov/2025 15:08:34] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 15:14:42,031 [INFO] Login attempt for user: 'testuser' - Result: SUCCESS
+2025-11-06 15:14:42,032 [INFO] 127.0.0.1 - - [06/Nov/2025 15:14:42] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 15:15:12,503 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\controllers\\auth_controller.py', reloading
+2025-11-06 15:15:12,747 [INFO]  * Restarting with stat
+2025-11-06 15:15:14,474 [WARNING]  * Debugger is active!
+2025-11-06 15:15:14,482 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 15:15:38,154 [INFO] 127.0.0.1 - - [06/Nov/2025 15:15:38] "[31m[1mGET /auth/login HTTP/1.1[0m" 405 -
+2025-11-06 15:15:45,874 [INFO] Login attempt for user: 'testuser' - Result: SUCCESS
+2025-11-06 15:15:45,874 [INFO] 127.0.0.1 - - [06/Nov/2025 15:15:45] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 15:16:03,682 [WARNING] Login attempt for user: 'tes11tuser' - Result: FAILED
+2025-11-06 15:16:03,683 [INFO] 127.0.0.1 - - [06/Nov/2025 15:16:03] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-06 15:17:59,276 [INFO] 127.0.0.1 - - [06/Nov/2025 15:17:59] "GET /file/8 HTTP/1.1" 200 -
+2025-11-06 15:18:30,318 [INFO] 127.0.0.1 - - [06/Nov/2025 15:18:30] "[31m[1mPUT /file/8 HTTP/1.1[0m" 400 -
+2025-11-06 15:18:44,428 [INFO] File saved: uploads\b6d84ca617634553a39ad7e47af9a12c_panda.jpg
+2025-11-06 15:18:44,624 [INFO] File updated: ID=8
+2025-11-06 15:18:44,626 [INFO] 127.0.0.1 - - [06/Nov/2025 15:18:44] "PUT /file/8 HTTP/1.1" 200 -
+2025-11-06 15:18:53,644 [INFO] 127.0.0.1 - - [06/Nov/2025 15:18:53] "GET /file/8 HTTP/1.1" 200 -
+2025-11-06 15:19:00,473 [INFO] File deleted from storage: uploads\b6d84ca617634553a39ad7e47af9a12c_panda.jpg
+2025-11-06 15:19:00,491 [INFO] Record deleted: ID=8
+2025-11-06 15:19:00,491 [INFO] 127.0.0.1 - - [06/Nov/2025 15:19:00] "DELETE /file/8 HTTP/1.1" 200 -
+2025-11-06 15:19:06,636 [INFO] 127.0.0.1 - - [06/Nov/2025 15:19:06] "[33mGET /file/8 HTTP/1.1[0m" 404 -
+2025-11-06 15:19:44,672 [INFO] File saved: uploads/178cd62b26da4598be5ab27413c3690b\4b50864272eb4d89a81a69ca851b2f32_panda.jpg
+2025-11-06 15:19:44,685 [INFO] 127.0.0.1 - - [06/Nov/2025 15:19:44] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-06 15:19:55,571 [INFO] 127.0.0.1 - - [06/Nov/2025 15:19:55] "[31m[1mPOST /file/16 HTTP/1.1[0m" 405 -
+2025-11-06 15:20:00,971 [INFO] 127.0.0.1 - - [06/Nov/2025 15:20:00] "GET /file/16 HTTP/1.1" 200 -
+2025-11-06 15:20:20,436 [WARNING] Login attempt for user: 'tes11tuser' - Result: FAILED
+2025-11-06 15:20:20,436 [INFO] 127.0.0.1 - - [06/Nov/2025 15:20:20] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-06 15:20:36,773 [INFO] Login attempt for user: 'testuser' - Result: SUCCESS
+2025-11-06 15:20:36,775 [INFO] 127.0.0.1 - - [06/Nov/2025 15:20:36] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 15:53:58,629 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\app.py', reloading
+2025-11-06 15:53:58,765 [INFO]  * Restarting with stat
+2025-11-06 15:54:00,565 [WARNING]  * Debugger is active!
+2025-11-06 15:54:00,579 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 15:57:47,012 [WARNING] Login attempt for user: 'wronguser' - Result: FAILED
+2025-11-06 15:57:47,012 [INFO] 127.0.0.1 - - [06/Nov/2025 15:57:47] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-06 15:58:01,947 [INFO] Login attempt for user: 'testuser' - Result: SUCCESS
+2025-11-06 15:58:01,947 [INFO] 127.0.0.1 - - [06/Nov/2025 15:58:01] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 15:58:20,541 [INFO] 127.0.0.1 - - [06/Nov/2025 15:58:20] "GET /file/16 HTTP/1.1" 200 -
+2025-11-06 16:07:41,061 [INFO] Login attempt for user: 'testuser' - Result: SUCCESS
+2025-11-06 16:07:41,062 [INFO] 127.0.0.1 - - [06/Nov/2025 16:07:41] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 16:12:05,405 [INFO]  * Detected change in 'C:\\Users\\John\\file-upload\\controllers\\auth_controller.py', reloading
+2025-11-06 16:12:05,565 [INFO]  * Restarting with stat
+2025-11-06 16:12:07,382 [WARNING]  * Debugger is active!
+2025-11-06 16:12:07,389 [INFO]  * Debugger PIN: 361-290-912
+2025-11-06 16:12:08,433 [WARNING] Login attempt for user: 'testuser' - Result: FAILED
+2025-11-06 16:12:08,434 [INFO] 127.0.0.1 - - [06/Nov/2025 16:12:08] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-06 16:12:15,766 [INFO] Login attempt for user: 'galagar' - Result: SUCCESS
+2025-11-06 16:12:15,771 [INFO] 127.0.0.1 - - [06/Nov/2025 16:12:15] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 16:12:27,948 [INFO] 127.0.0.1 - - [06/Nov/2025 16:12:27] "GET /file/16 HTTP/1.1" 200 -
+2025-11-06 16:28:55,181 [INFO] Login attempt for user: 'galagar' - Result: SUCCESS
+2025-11-06 16:28:55,182 [INFO] 127.0.0.1 - - [06/Nov/2025 16:28:55] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 16:29:30,933 [INFO] Login attempt for user: 'galagar' - Result: SUCCESS
+2025-11-06 16:29:30,934 [INFO] 127.0.0.1 - - [06/Nov/2025 16:29:30] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 16:29:35,590 [WARNING] Login attempt for user: 'galaqqgar' - Result: FAILED
+2025-11-06 16:29:35,590 [INFO] 127.0.0.1 - - [06/Nov/2025 16:29:35] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-06 16:29:40,773 [WARNING] Login attempt for user: 'galaqqgar' - Result: FAILED
+2025-11-06 16:29:40,775 [INFO] 127.0.0.1 - - [06/Nov/2025 16:29:40] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-06 16:31:20,164 [INFO] Login attempt for user: 'galagar' - Result: SUCCESS
+2025-11-06 16:31:20,164 [INFO] 127.0.0.1 - - [06/Nov/2025 16:31:20] "POST /auth/login HTTP/1.1" 200 -
+2025-11-06 16:31:24,451 [WARNING] Login attempt for user: 'galagar' - Result: FAILED
+2025-11-06 16:31:24,453 [INFO] 127.0.0.1 - - [06/Nov/2025 16:31:24] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-08 08:35:22,170 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-08 08:35:22,171 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-08 08:35:22,174 [INFO]  * Restarting with stat
+2025-11-08 08:35:23,329 [WARNING]  * Debugger is active!
+2025-11-08 08:35:23,342 [INFO]  * Debugger PIN: 361-290-912
+2025-11-08 08:40:44,058 [WARNING] Login attempt for user: 'wronguser' - Result: FAILED
+2025-11-08 08:40:44,060 [INFO] 127.0.0.1 - - [08/Nov/2025 08:40:44] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-08 08:40:52,580 [INFO] Login attempt for user: 'galagar' - Result: SUCCESS
+2025-11-08 08:40:52,585 [INFO] 127.0.0.1 - - [08/Nov/2025 08:40:52] "POST /auth/login HTTP/1.1" 200 -
+2025-11-08 08:41:31,447 [INFO] File saved: uploads/ab9f6b722465478a9fd68239165cf685\29b76092bb0c49869a496a30ba886c4d_pennywise.jpg
+2025-11-08 08:41:31,456 [INFO] 127.0.0.1 - - [08/Nov/2025 08:41:31] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-08 08:42:03,615 [INFO] 127.0.0.1 - - [08/Nov/2025 08:42:03] "GET /file/17 HTTP/1.1" 200 -
+2025-11-08 08:42:28,787 [INFO] File saved: uploads\7289abfae2524a58b0816c0a05641fac_invoker.jpg
+2025-11-08 08:42:28,802 [INFO] File updated: ID=17
+2025-11-08 08:42:28,804 [INFO] 127.0.0.1 - - [08/Nov/2025 08:42:28] "PUT /file/17 HTTP/1.1" 200 -
+2025-11-08 08:42:35,959 [INFO] 127.0.0.1 - - [08/Nov/2025 08:42:35] "GET /file/17 HTTP/1.1" 200 -
+2025-11-08 08:42:44,018 [INFO] File deleted from storage: uploads\7289abfae2524a58b0816c0a05641fac_invoker.jpg
+2025-11-08 08:42:44,050 [INFO] Record deleted: ID=17
+2025-11-08 08:42:44,050 [INFO] 127.0.0.1 - - [08/Nov/2025 08:42:44] "DELETE /file/17 HTTP/1.1" 200 -
+2025-11-08 08:42:47,989 [INFO] 127.0.0.1 - - [08/Nov/2025 08:42:47] "[33mGET /file/17 HTTP/1.1[0m" 404 -
+2025-11-08 11:41:12,114 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-08 11:41:12,115 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-08 11:41:12,118 [INFO]  * Restarting with stat
+2025-11-08 11:41:13,305 [WARNING]  * Debugger is active!
+2025-11-08 11:41:13,311 [INFO]  * Debugger PIN: 109-105-135
+2025-11-08 11:43:28,786 [INFO] Login attempt for user: 'galagar' - Result: SUCCESS
+2025-11-08 11:43:28,787 [INFO] 127.0.0.1 - - [08/Nov/2025 11:43:28] "POST /auth/login HTTP/1.1" 200 -
+2025-11-08 11:43:37,352 [WARNING] Login attempt for user: 'galagar' - Result: FAILED
+2025-11-08 11:43:37,356 [INFO] 127.0.0.1 - - [08/Nov/2025 11:43:37] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-08 11:44:11,202 [INFO] File saved: uploads/af0d06986a2e43c7ac8c00c07a52f2d7\7cb150f2bc454dfaae8d339089856498_pennywise.jpg
+2025-11-08 11:44:11,207 [INFO] 127.0.0.1 - - [08/Nov/2025 11:44:11] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-11-08 11:44:26,438 [INFO] 127.0.0.1 - - [08/Nov/2025 11:44:26] "GET /file/19 HTTP/1.1" 200 -
+2025-11-08 11:44:49,341 [INFO] File saved: uploads\16c2330b3c1b4e999b2752a39f8fba99_invoker.jpg
+2025-11-08 11:44:49,363 [INFO] File updated: ID=19
+2025-11-08 11:44:49,366 [INFO] 127.0.0.1 - - [08/Nov/2025 11:44:49] "PUT /file/19 HTTP/1.1" 200 -
+2025-11-08 11:44:53,806 [INFO] 127.0.0.1 - - [08/Nov/2025 11:44:53] "GET /file/19 HTTP/1.1" 200 -
+2025-11-08 11:44:58,799 [INFO] File deleted from storage: uploads\16c2330b3c1b4e999b2752a39f8fba99_invoker.jpg
+2025-11-08 11:44:58,811 [INFO] Record deleted: ID=19
+2025-11-08 11:44:58,812 [INFO] 127.0.0.1 - - [08/Nov/2025 11:44:58] "DELETE /file/19 HTTP/1.1" 200 -
+2025-11-08 11:45:03,617 [INFO] 127.0.0.1 - - [08/Nov/2025 11:45:03] "[33mGET /file/19 HTTP/1.1[0m" 404 -
+2025-11-08 11:46:38,112 [INFO] Login attempt for user: 'galagar' - Result: SUCCESS
+2025-11-08 11:46:38,113 [INFO] 127.0.0.1 - - [08/Nov/2025 11:46:38] "POST /auth/login HTTP/1.1" 200 -
+2025-11-08 11:46:41,556 [WARNING] Login attempt for user: 'galagar' - Result: FAILED
+2025-11-08 11:46:41,556 [INFO] 127.0.0.1 - - [08/Nov/2025 11:46:41] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-11-08 11:47:00,087 [INFO] 127.0.0.1 - - [08/Nov/2025 11:47:00] "[33mGET /file/19 HTTP/1.1[0m" 404 -
+2025-11-08 11:47:05,030 [INFO] 127.0.0.1 - - [08/Nov/2025 11:47:05] "GET /file/1 HTTP/1.1" 200 -
+2025-11-08 11:47:35,846 [INFO] File saved: uploads\024ffddd2fca4608add84ed95393c661_invoker.jpg
+2025-11-08 11:47:35,857 [INFO] File updated: ID=1
+2025-11-08 11:47:35,859 [INFO] 127.0.0.1 - - [08/Nov/2025 11:47:35] "PUT /file/1 HTTP/1.1" 200 -
+2025-11-08 11:47:39,840 [INFO] 127.0.0.1 - - [08/Nov/2025 11:47:39] "GET /file/1 HTTP/1.1" 200 -
+2025-11-08 11:47:44,759 [INFO] File deleted from storage: uploads\024ffddd2fca4608add84ed95393c661_invoker.jpg
+2025-11-08 11:47:44,775 [INFO] Record deleted: ID=1
+2025-11-08 11:47:44,775 [INFO] 127.0.0.1 - - [08/Nov/2025 11:47:44] "DELETE /file/1 HTTP/1.1" 200 -
+2025-11-08 11:47:48,242 [INFO] 127.0.0.1 - - [08/Nov/2025 11:47:48] "[33mGET /file/1 HTTP/1.1[0m" 404 -
